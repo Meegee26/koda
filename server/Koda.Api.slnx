@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Koda.Api\Koda.Api.csproj" />
+  <Project Path="Koda.Core/Koda.Core.csproj" Id="04f51452-f3f9-4310-b142-48db7c31ec89" />
+  <Project Path="Koda.Infrastructure/Koda.Infrastructure.csproj" Id="a83bdf86-ec71-4607-beaf-b4458a06412c" />
+</Solution>
